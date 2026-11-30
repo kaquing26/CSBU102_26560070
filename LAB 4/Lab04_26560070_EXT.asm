@@ -4,7 +4,7 @@
 
 .text
 .globl main
-main:
+main: 
     li   $v0, 5             # read n (n >= 0)
     syscall
     add  $a0, $v0, $zero
