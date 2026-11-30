@@ -2,10 +2,10 @@
 # Student ID: 26560070
 # Purpose: Compute the sum 1 + 2 + ... + n recursively using separate stack frames per activation.
 
-.text
+.text 
 .globl main
 main: 
-    li   $v0, 5             # read n (n >= 0)
+    li   $v0, 5             # read n (n >= 0) 
     syscall
     add  $a0, $v0, $zero
     jal  sum_to             # $v0 = sum_to(n)
