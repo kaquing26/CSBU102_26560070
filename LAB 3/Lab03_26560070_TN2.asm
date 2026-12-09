@@ -1,7 +1,6 @@
 # Name:Phùng Gia Vinh
 # Student ID:26560070
 # Purpose: Clamp an input integer x into the range [lo, hi] using a leaf procedure.
-
 .text
 .globl main
 main:
